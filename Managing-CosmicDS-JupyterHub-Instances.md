@@ -1,4 +1,4 @@
-# Setup
+# AWS Setup
 
 Following The Littlest JupyterHub setup documentation available [here](). While it is a bit outdated in terms of e.g. screenshots, it covers all the necessary instance creation. Some notes:
 
