@@ -96,14 +96,14 @@ jhsingle-native-proxy --destport 0 --port $port voila $presentation_path {--}por
 ```
 sudo vi /opt/tljh/config/jupyterhub_config.d/spawner.py
 ```
-and fill it with the follow:
+and fill it with the following:
 ```python
 c.Spawner.cmd = '/usr/local/bin/voila-wrapper'
 c.Spawner.environment = {'JUPYTERHUB_ANYONE': '1'}
 c.Spawner.http_timeout = 120
 ```
 
-At this point, our spawner and webapp should be fully installed. We'll reload the jupyterhub using `sudo tljh-config reload`. Then, visit the AWS instance's public address. You should see the CosmicDS webapp, however, some functionality will not work (mainly, the pywwt widgets).
+At this point, our spawner and webapp should be fully installed. We'll reload the jupyterhub using `sudo tljh-config reload`. Then, visit the AWS instance's public address. You should see the CosmicDS webapp, however some functionality will not work (mainly, the pywwt widgets).
 
 # Fixing PyWWT
 
