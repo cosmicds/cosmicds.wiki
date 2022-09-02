@@ -32,3 +32,5 @@ app
 ```
 
 ## Reporting Issues
+
+Please leave a comment on the GitHub issue for each problem that you notice.
