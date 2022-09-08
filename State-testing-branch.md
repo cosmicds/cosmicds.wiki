@@ -10,7 +10,10 @@ The state testing branch can be found [here](https://github.com/Carifio24/cosmic
 
 - You'll also need the state testing branch of cosmicds, linked above
 
-`pip install git+https://github.com/Carifio24/cosmicds/tree/state-testing`
+`pip install git+https://github.com/Carifio24/cosmicds/tree/state-testing`  -> Note from @patudom: this didn't work. (error: '  fatal: repository 'https://github.com/Carifio24/cosmicds/tree/state-testing/' not found')
+
+Did you mean:
+`pip install git+https://github.com/Carifio24/cosmicds.git@state-testing`?
 
 ## Testing
 
