@@ -33,4 +33,4 @@ app
 
 ## Reporting Issues
 
-Please leave a comment on the GitHub issue for each problem that you notice.
+Please leave a comment on the GitHub [issue](https://github.com/cosmicds/cosmicds/issues/146) for each problem that you notice.
