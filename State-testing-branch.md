@@ -6,11 +6,20 @@ The state testing branch can be found [here](https://github.com/Carifio24/cosmic
 
 - You'll need to install the `hubbleds` package. Since @Carifio24 will fix bugs as they come in, use the branch located [here](https://github.com/Carifio24/hubbleds/tree/state-testing)
 
-`pip install git+https://github.com/Carifio24/hubbleds.git@state-testing`
+I would recommend creating a new conda environment, cloning the `state-testing` branch of both the `cosmicds` and `hubbleds` repositories, and installing in editable mode. See the recipe below:
 
-- You'll also need the state testing branch of cosmicds, linked above
-
-`pip install git+https://github.com/Carifio24/cosmicds.git@state-testing` (Thanks for the fix @patudom)
+```
+conda create --name state-testing -y python=3.9 # Feel free to change the environment name
+conda activate state-testing
+mkdir state-testing # Again, feel free to change this
+cd state-testing
+git clone https://github.com/Carifio24/hubbleds.git --branch state-testing
+git clone https://github.com/Carifio24/cosmicds.git --branch state-testing
+cd hubbleds
+pip install -e .
+cd ../cosmicds
+pip install -e .
+```
 
 ## Testing
 
