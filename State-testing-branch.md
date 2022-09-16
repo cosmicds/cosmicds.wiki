@@ -21,6 +21,11 @@ cd ../cosmicds
 pip install -e .
 ```
 
+To update either of the repositories with new commits, go into that repository's folder and run:
+```
+git pull origin state-testing
+```
+
 ## Testing
 
 When you want to start the app as a "new student", use the `create_new_student` keyword when instantiating the application:
