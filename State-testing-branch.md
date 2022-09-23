@@ -28,9 +28,7 @@ python setup.py develop
 ```
 
 ## Installation Option 2
-Pat uses an alternate set-up
-* when the cosmicds/hubbleds directories are in a separate state-testing folder, they are indistinguishable in my terminal from the regular cosmicds/hubbleds directories, so I get them mixed up.
-* On a clean install, hubbleds had an error when cosmicds wasn't installed first.
+Pat uses an alternate set-up (because when the cosmicds/hubbleds directories are in a separate state-testing folder, they are indistinguishable in my terminal from the regular cosmicds/hubbleds directories, so I get them mixed up).
 ```
 conda create --name state-testing -y python=3.9 # Feel free to change the environment name
 conda activate state-testing
@@ -38,13 +36,17 @@ conda install pip jupyter -y
 # In GitHub directory (or wherever you prefer)
 git clone https://github.com/Carifio24/hubbleds.git --branch state-testing hubbleds-statetesting # clones to this folder name; feel free to change
 git clone https://github.com/Carifio24/cosmicds.git --branch state-testing cosmicds-statetesting # clones to this folder name; feel free to change
-cd cosmicds-statetesting
-python setup.py develop # I'm not sure if it matters when you do this, but I think the installation was cranky when I didn't have this first. (See issue #148)
+cd hubbleds-statetesting
 pip install -e .
-cd ../hubbleds-statetesting
+cd ../cosmicds-statetesting
 pip install -e .
-
+python setup.py develop # (This is an issue for the cosmicds repo but not hubbleds)
+cosmicds hubble
 ```
+To leave state-testing environment
+'''
+conda deactivate
+'''
 
 To update either of the repositories with new commits, go into that repository's folder and run:
 ```
