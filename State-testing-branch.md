@@ -12,6 +12,7 @@ I would recommend creating a new conda environment, cloning the `state-testing` 
 ```
 conda create --name state-testing -y python=3.9 # Feel free to change the environment name
 conda activate state-testing
+conda install pip jupyter -y
 mkdir state-testing # Again, feel free to change this
 cd state-testing
 git clone https://github.com/Carifio24/hubbleds.git --branch state-testing
